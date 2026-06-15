@@ -1,5 +1,8 @@
 # Pumpkin pie recipe
 
+## Start in September
+- Only buy fresh pumpkins
+- Never trust sellers on the streets
 
 ## Preparation
 
